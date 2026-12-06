@@ -16,6 +16,8 @@ I build, harden, and automate cloud environments with a focus on **Google Cloud 
 
 Currently, I work as a **Security Engineer** at the **Google Operations Center**, helping protect millions of users by investigating sophisticated attack vectors related to Phishing, Social Engineering, Malware attacks; and building automation to scale detection and response.
 
+Happy to connect with you!
+
 ---
 
 ## Core Technical Stack
