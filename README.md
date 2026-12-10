@@ -33,7 +33,7 @@ Happy to connect with you!
 
 ### In-Progress Certifications & Specializations
 - ✅ **Google Cybersecurity Professional Certificate**
-- 🚧 **Google Cloud Cybersecurity Certificate**
-- 🚧 **Google Cloud Associate Cloud Engineer (ACE)**
-- 🚧 **Google Cloud Professional Cloud Security Engineer (PCSE)**
-- 🚧 **AWS Solutions Architect - Associate (SAA)**
+- 🚧 **Google Cloud Cybersecurity Certificate** - Target 2027
+- 🚧 **Google Cloud Associate Cloud Engineer (ACE)** - Target 2027
+- 🚧 **Google Cloud Professional Cloud Security Engineer (PCSE)** - Target 2027
+- 🚧 **AWS Solutions Architect - Associate (SAA)** - Target 2027
