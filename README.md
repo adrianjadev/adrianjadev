@@ -22,7 +22,7 @@ Happy to connect with you!
 
 ## Core Technical Stack
 
-- **Cloud Platform:** GCP • IAM • VPC • Cloud NAT • Firewall Rules • Load Balancing • Compute Engine • Cloud Storage
+- **Cloud Platform:** Google Cloud Console • Cloud Shell • Security Command Center • GCP • IAM • VPC • Cloud NAT • Firewall Rules • Load Balancing • Compute Engine • Cloud Storage
 - **Security & Architecture:** Zero-Trust • Least-Privilege IAM • SSO • Network Segmentation • Defense-in-Depth • Ethical Hacking Fundamentals
 - **Infrastructure as Code:** Terraform • HCL • Reusable Modules • Remote State • Drift & Lifecycle Management
 - **Containers & Orchestration:** Kubernetes (GKE) • Docker
