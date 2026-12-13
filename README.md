@@ -32,8 +32,18 @@ Happy to connect with you!
 ---
 
 ### In-Progress Certifications & Specializations
-- ✅ **Google Cybersecurity Professional Certificate**
-- ✅ **Google Cloud Cybersecurity Certificate**
-- 🚧 **Google Cloud Associate Cloud Engineer (ACE)** - Target 2027
-- 🚧 **Google Cloud Professional Cloud Security Engineer (PCSE)** - Target 2027
-- 🚧 **AWS Solutions Architect - Associate (SAA)** - Target 2027
+
+- **Cloud Security / DevSecOps:**
+  - ✅ **Google Cybersecurity Professional Certificate**
+  - ✅ **Google Cloud Cybersecurity Certificate**
+  - 🚧 **Google Cloud Associate Cloud Engineer (ACE)** - Target 2027
+  - 🚧 **Google Cloud Professional Cloud Security Engineer (PCSE)** - Target 2027
+  - 🚧 **AWS Solutions Architect - Associate (SAA)** - Target 2027
+
+- **Cybersecurity:**
+  - ✅ **Cisco: Introduction to Cybersecurity**
+  - ✅ **Cisco: Cybersecurity Defense Analyst Career Path**
+  - ✅ **Cisco: Junior Cybersecurity Analyst Career Path**
+  - ✅ **Cisco: Endpoint Security**
+  - ✅ **Cisco: Ethical Hacker**
+
